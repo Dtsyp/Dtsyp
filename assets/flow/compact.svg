@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 325" width="420" height="325" role="img" aria-labelledby="title desc">
+  <title id="title">A request under load</title>
+  <desc id="desc">An API accepts a job after it enters a bounded queue. Workers process accepted jobs and write the results. If the queue is full, the next caller is asked to retry later. The three occupancy examples show normal load, a burst, and a queue at capacity.</desc>
+  <style>
+@media (prefers-color-scheme: dark){
+.fill-surface{fill:#10191e}
+.stroke-line{stroke:#394c51}
+.stroke-teal{stroke:#6ddfc3}
+.stroke-amber{stroke:#ffc16c}
+.fill-amber{fill:#ffc16c}
+.fill-panel{fill:#19262c}
+.stroke-deep-teal{stroke:#87edcf}
+.fill-ink{fill:#f0f6f5}
+.fill-soft{fill:#34484b}
+.fill-teal{fill:#6ddfc3}
+.fill-pale-teal{fill:#203b37}
+.fill-pale-amber{fill:#3a3020}
+.fill-muted{fill:#bed0d0}
+}
+@media (prefers-reduced-motion: no-preference){
+.arrive{animation:arrive 4.8s linear 1 both}
+@keyframes arrive{0%{opacity:0;transform:translate(177px,49px)}5%{opacity:0;transform:translate(177px,49px)}5.6%{opacity:1;transform:translate(177px,49px)}15.35%{opacity:1;transform:translate(218px,49px)}16%{opacity:0;transform:translate(218px,49px)}100%{opacity:0;transform:translate(218px,49px)}}
+.dispatch{animation:dispatch 4.8s linear 1 both}
+@keyframes dispatch{0%{opacity:0;transform:translate(312.5px,79px)}19%{opacity:0;transform:translate(312.5px,79px)}19.6%{opacity:1;transform:translate(312.5px,79px)}34.35%{opacity:1;transform:translate(312.5px,173px)}35%{opacity:0;transform:translate(312.5px,173px)}100%{opacity:0;transform:translate(312.5px,173px)}}
+.finish{animation:finish 4.8s linear 1 both}
+@keyframes finish{0%{opacity:0;transform:translate(220px,206px)}37%{opacity:0;transform:translate(220px,206px)}37.6%{opacity:1;transform:translate(220px,206px)}49.35%{opacity:1;transform:translate(179px,206px)}50%{opacity:0;transform:translate(179px,206px)}100%{opacity:0;transform:translate(179px,206px)}}
+.overflow{animation:overflow 4.8s linear 1 both}
+@keyframes overflow{0%{opacity:0;transform:translate(177px,49px)}72%{opacity:0;transform:translate(177px,49px)}72.6%{opacity:1;transform:translate(177px,49px)}81.35%{opacity:1;transform:translate(218px,49px)}82%{opacity:0;transform:translate(218px,49px)}100%{opacity:0;transform:translate(218px,49px)}}
+.decline{animation:decline 4.8s linear 1 both}
+@keyframes decline{0%{opacity:0;transform:translate(312.5px,80px)}83%{opacity:0;transform:translate(312.5px,80px)}83.6%{opacity:1;transform:translate(312.5px,80px)}86.4582%{opacity:1;transform:translate(312.5px,120px)}97.35%{opacity:1;transform:translate(179px,120px)}98%{opacity:0;transform:translate(179px,120px)}100%{opacity:0;transform:translate(179px,120px)}}
+.slot2{animation:fill2 4.8s linear 1 both}
+@keyframes fill2{0%,56%{opacity:0}58%,100%{opacity:1}}
+.slot3{animation:fill3 4.8s linear 1 both}
+@keyframes fill3{0%,61%{opacity:0}63%,100%{opacity:1}}
+.slot4{animation:fill4 4.8s linear 1 both}
+@keyframes fill4{0%,65%{opacity:0}67%,100%{opacity:1}}
+.slot5{animation:fill5 4.8s linear 1 both}
+@keyframes fill5{0%,69%{opacity:0}71%,100%{opacity:1}}
+}
+</style>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <rect x="0.8" y="0.8" width="418.4" height="323.4" rx="12" stroke-width="1.25" fill="#f5f9f8" stroke="#c4d5d2" class="fill-surface stroke-line"/>
+    <path d="M177 49 L218 49" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#097664" class="stroke-teal"/>
+    <path d="M212 45.9 L218 49 L212 52.1" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#097664" class="stroke-teal"/>
+    <path d="M312.5 79 L312.5 173" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#097664" class="stroke-teal"/>
+    <path d="M315.6 167 L312.5 173 L309.4 167" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#097664" class="stroke-teal"/>
+    <path d="M220 206 L179 206" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#097664" class="stroke-teal"/>
+    <path d="M185 209.1 L179 206 L185 202.9" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#097664" class="stroke-teal"/>
+    <path d="M312.5 120 L179 120" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" stroke="#96520e" class="stroke-amber"/>
+    <path d="M185 123.1 L179 120 L185 116.9" fill="none" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke="#96520e" class="stroke-amber"/>
+    <circle cx="312.5" cy="120" r="2.8" fill="#96520e" class="fill-amber"/>
+    <g id="card-api">
+      <rect x="17" y="20" width="158" height="58" rx="9" stroke-width="1.25" fill="#ffffff" stroke="#c4d5d2" class="fill-panel stroke-line"/>
+      <g transform="translate(31 28)">
+        <path d="M7 5 2 10l5 5m12-10 5 5-5 5M15 2l-4 16" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke="#0a6255" class="stroke-deep-teal"/>
+      </g>
+      <text x="31" y="68" font-size="16.5" font-weight="640" text-anchor="start" fill="#172b31" class="fill-ink">API</text>
+    </g>
+    <g id="card-queue">
+      <rect x="222" y="20" width="181" height="58" rx="9" stroke-width="1.25" fill="#ffffff" stroke="#c4d5d2" class="fill-panel stroke-line"/>
+      <g transform="translate(236 28)">
+        <rect x="0.0" y="3" width="6.1" height="13" rx="1.8" fill="#dde9e6" class="fill-soft"/>
+        <rect x="0.0" y="3" width="6.1" height="13" rx="1.8" class="slot1 fill-teal" fill="#097664"/>
+        <rect x="8.2" y="3" width="6.1" height="13" rx="1.8" fill="#dde9e6" class="fill-soft"/>
+        <rect x="8.2" y="3" width="6.1" height="13" rx="1.8" class="slot2 fill-teal" fill="#097664"/>
+        <rect x="16.4" y="3" width="6.1" height="13" rx="1.8" fill="#dde9e6" class="fill-soft"/>
+        <rect x="16.4" y="3" width="6.1" height="13" rx="1.8" class="slot3 fill-teal" fill="#097664"/>
+        <rect x="24.599999999999998" y="3" width="6.1" height="13" rx="1.8" fill="#dde9e6" class="fill-soft"/>
+        <rect x="24.599999999999998" y="3" width="6.1" height="13" rx="1.8" class="slot4 fill-teal" fill="#097664"/>
+        <rect x="32.8" y="3" width="6.1" height="13" rx="1.8" fill="#dde9e6" class="fill-soft"/>
+        <rect x="32.8" y="3" width="6.1" height="13" rx="1.8" class="slot5 fill-teal" fill="#097664"/>
+      </g>
+      <text x="236" y="68" font-size="16.5" font-weight="640" text-anchor="start" fill="#172b31" class="fill-ink">Bounded queue</text>
+    </g>
+    <g id="card-workers">
+      <rect x="222" y="177" width="181" height="58" rx="9" stroke-width="1.25" fill="#ffffff" stroke="#c4d5d2" class="fill-panel stroke-line"/>
+      <g transform="translate(236 185)">
+        <rect x="3" y="5" width="17" height="11" rx="2.4" stroke-width="1.25" fill="#d9efe8" stroke="#097664" class="fill-pale-teal stroke-teal"/>
+        <path d="M7 2h15a2 2 0 0 1 2 2v8M0 9h2.5M0 13h2.5M8 9h7M8 12h4" fill="none" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" stroke="#0a6255" class="stroke-deep-teal"/>
+      </g>
+      <text x="236" y="225" font-size="16.5" font-weight="640" text-anchor="start" fill="#172b31" class="fill-ink">Inference workers</text>
+    </g>
+    <g id="card-results">
+      <rect x="17" y="177" width="158" height="58" rx="9" stroke-width="1.25" fill="#ffffff" stroke="#c4d5d2" class="fill-panel stroke-line"/>
+      <g transform="translate(31 185)">
+        <ellipse cx="12" cy="4.5" rx="9" ry="3.6" stroke-width="1.5" fill="#d9efe8" stroke="#097664" class="fill-pale-teal stroke-teal"/>
+        <path d="M3 4.5v11c0 2 4 3.6 9 3.6s9-1.6 9-3.6v-11M3 10c0 2 4 3.6 9 3.6s9-1.6 9-3.6" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#0a6255" class="stroke-deep-teal"/>
+      </g>
+      <text x="31" y="225" font-size="16.5" font-weight="640" text-anchor="start" fill="#172b31" class="fill-ink">Results</text>
+    </g>
+    <rect x="17" y="101" width="158" height="38" rx="8" stroke-width="1.25" fill="#fff0d8" stroke="#96520e" class="fill-pale-amber stroke-amber"/>
+    <path d="M41 114l-5 5 5 5M36 119h8c3 0 5-2 5-5" fill="none" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" stroke="#96520e" class="stroke-amber"/>
+    <text x="59" y="125.3" font-size="15.2" font-weight="630" text-anchor="start" fill="#96520e" class="fill-amber">Retry later</text>
+    <text x="239" y="110" font-size="13" font-weight="580" text-anchor="middle" fill="#96520e" class="fill-amber">Queue full</text>
+    <path d="M17 254H402" fill="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke="#c4d5d2" class="stroke-line"/>
+    <text x="17" y="281" font-size="14.2" font-weight="590" text-anchor="start" fill="#465e63" class="fill-muted">Normal load</text>
+    <rect x="17" y="292" width="10.5" height="8" rx="1.7" fill="#097664" class="fill-teal"/>
+    <rect x="31" y="292" width="10.5" height="8" rx="1.7" fill="#dde9e6" class="fill-soft"/>
+    <rect x="45" y="292" width="10.5" height="8" rx="1.7" fill="#dde9e6" class="fill-soft"/>
+    <rect x="59" y="292" width="10.5" height="8" rx="1.7" fill="#dde9e6" class="fill-soft"/>
+    <rect x="73" y="292" width="10.5" height="8" rx="1.7" fill="#dde9e6" class="fill-soft"/>
+    <path d="M141 269v37" fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="#c4d5d2" class="stroke-line"/>
+    <text x="153" y="281" font-size="14.2" font-weight="590" text-anchor="start" fill="#465e63" class="fill-muted">Burst</text>
+    <rect x="153" y="292" width="10.5" height="8" rx="1.7" fill="#097664" class="fill-teal"/>
+    <rect x="167" y="292" width="10.5" height="8" rx="1.7" fill="#097664" class="fill-teal"/>
+    <rect x="181" y="292" width="10.5" height="8" rx="1.7" fill="#097664" class="fill-teal"/>
+    <rect x="195" y="292" width="10.5" height="8" rx="1.7" fill="#dde9e6" class="fill-soft"/>
+    <rect x="209" y="292" width="10.5" height="8" rx="1.7" fill="#dde9e6" class="fill-soft"/>
+    <path d="M273 269v37" fill="none" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" stroke="#c4d5d2" class="stroke-line"/>
+    <text x="285" y="281" font-size="14.2" font-weight="590" text-anchor="start" fill="#465e63" class="fill-muted">At capacity</text>
+    <rect x="285" y="292" width="10.5" height="8" rx="1.7" fill="#96520e" class="fill-amber"/>
+    <rect x="299" y="292" width="10.5" height="8" rx="1.7" fill="#96520e" class="fill-amber"/>
+    <rect x="313" y="292" width="10.5" height="8" rx="1.7" fill="#96520e" class="fill-amber"/>
+    <rect x="327" y="292" width="10.5" height="8" rx="1.7" fill="#96520e" class="fill-amber"/>
+    <rect x="341" y="292" width="10.5" height="8" rx="1.7" fill="#96520e" class="fill-amber"/>
+    <g opacity="0" class="arrive">
+      <circle r="4.25" fill="#097664" class="fill-teal"/>
+    </g>
+    <g opacity="0" class="dispatch">
+      <circle r="4.25" fill="#097664" class="fill-teal"/>
+    </g>
+    <g opacity="0" class="finish">
+      <circle r="4.25" fill="#097664" class="fill-teal"/>
+    </g>
+    <g opacity="0" class="overflow">
+      <rect x="-3.8" y="-3.8" width="7.6" height="7.6" rx="1.8" fill="#96520e" class="fill-amber"/>
+    </g>
+    <g opacity="0" class="decline">
+      <rect x="-3.8" y="-3.8" width="7.6" height="7.6" rx="1.8" fill="#96520e" class="fill-amber"/>
+    </g>
+  </g>
+</svg>
