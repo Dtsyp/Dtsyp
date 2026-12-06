@@ -18,7 +18,8 @@ I helped build a company-wide platform for more than 20 teams. I designed its fr
   <strong>Backend</strong><br>
   <img src="./assets/stack/python.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Python &emsp;
   <img src="./assets/stack/fastapi.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;FastAPI &emsp;
-  <img src="./assets/stack/go.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Go
+  <img src="./assets/stack/go.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Go &emsp;
+  <img src="./assets/stack/nodejs.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Node.js
 </p>
 
 <p>
