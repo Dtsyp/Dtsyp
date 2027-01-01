@@ -42,6 +42,46 @@ I track the **age of the oldest queued job** alongside **p99 time from submissio
 
 Latency is measurable as soon as a result is ready. Labels may arrive much later. Recording the model version with each prediction lets me evaluate the right release when they do.
 
+## Languages, frameworks and infrastructure
+
+<p>
+  <strong>Frontend</strong> &nbsp;·&nbsp; Micro-frontends, server-side rendering (SSR) and Storybook<br>
+  <img src="./assets/stack/react.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;React &emsp;
+  <img src="./assets/stack/typescript.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;TypeScript
+</p>
+
+<p>
+  <strong>Backend &amp; APIs</strong> &nbsp;·&nbsp; REST, GraphQL and gRPC<br>
+  <img src="./assets/stack/python.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Python &emsp;
+  <img src="./assets/stack/fastapi.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;FastAPI &emsp;
+  <img src="./assets/stack/go.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Go &emsp;
+  <img src="./assets/stack/nodejs.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Node.js
+</p>
+
+<p>
+  <strong>Machine learning &amp; AI</strong> &nbsp;·&nbsp; Hybrid search, RAG, AI agents and LLM evaluation<br>
+  <img src="./assets/stack/numpy.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;NumPy &emsp;
+  <img src="./assets/stack/pandas.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;pandas &emsp;
+  <img src="./assets/stack/scikitlearn.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;scikit-learn &emsp;
+  <img src="./assets/stack/pytorch.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;PyTorch &emsp;
+  <img src="./assets/stack/tensorflow.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;TensorFlow
+</p>
+
+<p>
+  <strong>Databases &amp; caching</strong> &nbsp;·&nbsp; SQLAlchemy and Alembic<br>
+  <img src="./assets/stack/sql.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;SQL &emsp;
+  <img src="./assets/stack/postgresql.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;PostgreSQL &emsp;
+  <img src="./assets/stack/redis.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Redis
+</p>
+
+<p>
+  <strong>Infrastructure &amp; tooling</strong> &nbsp;·&nbsp; CI/CD and monorepos with Turborepo<br>
+  <img src="./assets/stack/docker.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Docker &emsp;
+  <img src="./assets/stack/kubernetes.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Kubernetes &emsp;
+  <img src="./assets/stack/linux.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Linux &emsp;
+  <img src="./assets/stack/git.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Git
+</p>
+
 ## Research
 
 I’m pursuing doctoral research in AI at ITMO University. I’m particularly interested in how statistical assumptions affect the way we evaluate ML systems.
@@ -56,48 +96,5 @@ These 28 synthetic observations illustrate **Simpson’s paradox**. The fitted s
 When comparing model releases, I’d also calculate accuracy using the same cohort weights for both releases. A shift in the mix of easy and hard cases can move overall accuracy even when accuracy within each cohort stays the same.
 
 [View the 28 observations (CSV)](./assets/research/simpson.csv)
-
-</details>
-
-<details>
-<summary><strong>Languages, frameworks and infrastructure</strong></summary>
-
-<p>
-  <strong>Frontend</strong><br>
-  <img src="./assets/stack/react.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;React &emsp;
-  <img src="./assets/stack/typescript.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;TypeScript
-</p>
-
-<p>
-  <strong>Backend</strong><br>
-  <img src="./assets/stack/python.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Python &emsp;
-  <img src="./assets/stack/fastapi.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;FastAPI &emsp;
-  <img src="./assets/stack/go.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Go &emsp;
-  <img src="./assets/stack/nodejs.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Node.js
-</p>
-
-<p>
-  <strong>Databases &amp; caching</strong><br>
-  <img src="./assets/stack/sql.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;SQL &emsp;
-  <img src="./assets/stack/postgresql.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;PostgreSQL &emsp;
-  <img src="./assets/stack/redis.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Redis
-</p>
-
-<p>
-  <strong>Data Science &amp; ML</strong><br>
-  <img src="./assets/stack/numpy.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;NumPy &emsp;
-  <img src="./assets/stack/pandas.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;pandas &emsp;
-  <img src="./assets/stack/scikitlearn.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;scikit-learn &emsp;
-  <img src="./assets/stack/pytorch.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;PyTorch &emsp;
-  <img src="./assets/stack/tensorflow.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;TensorFlow
-</p>
-
-<p>
-  <strong>Infrastructure &amp; tooling</strong><br>
-  <img src="./assets/stack/docker.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Docker &emsp;
-  <img src="./assets/stack/kubernetes.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Kubernetes &emsp;
-  <img src="./assets/stack/linux.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Linux &emsp;
-  <img src="./assets/stack/git.svg" width="26" height="26" align="absmiddle" alt="">&nbsp;Git
-</p>
 
 </details>
